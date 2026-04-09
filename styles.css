@@ -1,0 +1,159 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 28px;
+  border-bottom: 1px solid #e8e8e8;
+  background: #fff;
+  position: relative;
+  z-index: 10;
+  height: 72px;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: #222;
+}
+
+.search-icon {
+  cursor: pointer;
+  color: #222;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 52px;
+  width: auto;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-bar-right svg {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  color: #222;
+}
+
+/* NAV */
+nav {
+  border-bottom: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li a {
+  display: block;
+  padding: 14px 24px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #222;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+nav ul li a:hover {
+  color: #7a3b3b;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 130px);
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+}
+
+/* TEXT */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 38%;
+  padding: 48px 60px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.hero-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px;
+  font-style: italic;
+  color: #7a3b3b;
+  line-height: 1.2;
+  text-align: right;
+  margin-bottom: 28px;
+}
+
+.shop-btn {
+  background: #7a3b3b;
+  color: #fff;
+  padding: 13px 36px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.shop-btn:hover {
+  background: #5e2d2d;
+}
